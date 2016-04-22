@@ -1,0 +1,194 @@
+<table>
+<tr>
+  <th>GEXF Attribute</th>
+  <th>Cytoscape Attribute</th>
+  <th>Custom Attribute</th>
+  <th>Comment</th>
+</tr>
+<tr>
+  <td>version</td>
+  <td></td>
+  <td></td>
+  <td>value used to determine appropriate schema</td>
+</tr>
+<tr>
+  <td>creator</td>
+  <td></td>
+  <td>creator</td>
+  <td></td>
+</tr>
+<tr>
+  <td>keywords</td>
+  <td></td>
+  <td>keywords</td>
+  <td></td>
+</tr>
+<tr>
+  <td>description</td>
+  <td></td>
+  <td>description</td>
+  <td></td>
+</tr>
+<tr>
+  <td>lastmodifieddate</td>
+  <td></td>
+  <td>lastmodifieddate</td>
+  <td></td>
+</tr>
+<tr>
+  <td>defaultedgetype</td>
+  <td></td>
+  <td></td>
+  <td>used to set "isDirected" flag</td>
+</tr>
+<tr>
+  <td>mode</td>
+  <td></td>
+  <td></td>
+  <td>only support for "static" is provided</td>
+</tr>
+<tr>
+  <td>id</td>
+  <td></td>
+  <td></td>
+  <td>value ignored</td>
+</tr>
+<tr>
+  <td>label</td>
+  <td>name</td>
+  <td></td>
+  <td></td>
+</tr>
+<tr>
+  <td>pid</td>
+  <td></td>
+  <td></td>
+  <td>value used when creating groups</td>
+</tr>
+<tr>
+  <td>source</td>
+  <td></td>
+  <td></td>
+  <td>used to set the source node for an edge</td>
+</tr>
+<tr>
+  <td>target</td>
+  <td></td>
+  <td></td>
+  <td>used to set the target node for an edge</td>
+</tr>
+<tr>
+  <td>edgetype</td>
+  <td></td>
+  <td></td>
+  <td>used to set isDirected flag</td>
+</tr>
+<tr>
+  <td>weight</td>
+  <td></td>
+  <td>weight</td>
+  <td></td>
+</tr>
+<tr>
+  <td>hex</td>
+  <td>NODE_FILL_COLOR</td>
+  <td></td>
+  <td></td>
+</tr>
+<tr>
+  <td>r</td>
+  <td>NODE_FILL_COLOR</td>
+  <td></td>
+  <td></td>
+</tr>
+<tr>
+  <td>g</td>
+  <td>NODE_FILL_COLOR</td>
+  <td></td>
+  <td></td>
+</tr>
+<tr>
+  <td>b</td>
+  <td>NODE_FILL_COLOR</td>
+  <td></td>
+  <td></td>
+</tr>
+<tr>
+  <td>a</td>
+  <td>NODE_TRANSPARENCY</td>
+  <td></td>
+  <td></td>
+</tr>
+<tr>
+  <td>x</td>
+  <td>NODE_X_LOCATION</td>
+  <td></td>
+  <td></td>
+</tr>
+<tr>
+  <td>y</td>
+  <td>NODE_Y_LOCATION</td>
+  <td></td>
+  <td></td>
+</tr>
+<tr>
+  <td>z</td>
+  <td>NODE_Z_LOCATION</td>
+  <td></td>
+  <td></td>
+</tr>
+<tr>
+  <td>size</td>
+  <td>NODE_WIDTH, NODE_HEIGHT</td>
+  <td></td>
+  <td></td>
+</tr>
+<tr>
+  <td>shape</td>
+  <td>NODE_SHAPE</td>
+  <td></td>
+  <td></td>
+</tr>
+<tr>
+  <td>hex</td>
+  <td>EDGE_STROKE_UNSELECTED_PAINT</td>
+  <td></td>
+  <td></td>
+</tr>
+<tr>
+  <td>r</td>
+  <td>EDGE_STROKE_UNSELECTED_PAINT</td>
+  <td></td>
+  <td></td>
+</tr>
+<tr>
+  <td>g</td>
+  <td>EDGE_STROKE_UNSELECTED_PAINT</td>
+  <td></td>
+  <td></td>
+</tr>
+<tr>
+  <td>b</td>
+  <td>EDGE_STROKE_UNSELECTED_PAINT</td>
+  <td></td>
+  <td></td>
+</tr>
+<tr>
+  <td>a</td>
+  <td>EDGE_TRANSPARENCY</td>
+  <td></td>
+  <td></td>
+</tr>
+<tr>
+  <td>shape</td>
+  <td>EDGE_LINE_TYPE</td>
+  <td></td>
+  <td></td>
+</tr>
+<tr>
+  <td>thickness</td>
+  <td>EDGE_WIDTH</td>
+  <td></td>
+  <td></td>
+</tr>
+</table>
