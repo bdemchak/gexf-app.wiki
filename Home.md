@@ -5,3 +5,5 @@ Welcome to the gexf-app wiki!
 [[Type Mapping|Type-Mapping]]
 
 [[EdgeType Mapping|EdgeType-Mapping]]
+
+[[Shape Mapping|Shape-Mapping]]
