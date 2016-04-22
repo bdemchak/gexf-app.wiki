@@ -1,0 +1,54 @@
+<table>
+<tr>
+  <th>GEXF Type</th>
+  <th>Cytoscape Type</th>
+</tr>
+<tr>
+  <td>integer</td>
+  <td>integer</td>
+</tr>
+<tr>
+  <td>long</td>
+  <td>long</td>
+</tr>
+<tr>
+  <td>float</td>
+  <td>dboule</td>
+</tr>
+<tr>
+  <td>double</td>
+  <td>double</td>
+</tr>
+<tr>
+  <td>boolean</td>
+  <td>boolean</td>
+</tr>
+<tr>
+  <td>string</td>
+  <td>string</td>
+</tr>
+<tr>
+  <td>listinteger</td>
+  <td>integer[]</td>
+</tr>
+<tr>
+  <td>listlong</td>
+  <td>long[]</td>
+</tr>
+<tr>
+  <td>listfloat</td>
+  <td>double[]</td>
+</tr>
+<tr>
+  <td>listdouble</td>
+  <td>double[]</td>
+</tr>
+<tr>
+  <td>listboolean</td>
+  <td>boolean[]</td>
+</tr>
+<tr>
+  <td>liststring</td>
+  <td>string[]</td>
+</tr>
+</table>
