@@ -1,0 +1,42 @@
+<table>
+<tr>
+  <th>GEXF Shape</th>
+  <th>Cytoscape Shape</th>
+</tr>
+<tr>
+  <td>disc</td>
+  <td>ellipse</td>
+<tr>
+<tr>
+  <td>square</td>
+  <td>rectangle</td>
+<tr>
+<tr>
+  <td>triangle</td>
+  <td>triangle</td>
+<tr>
+<tr>
+  <td>diamond</td>
+  <td>diamond</td>
+<tr>
+<tr>
+  <td>image</td>
+  <td>octagon</td>
+<tr>
+<tr>
+  <td>solid</td>
+  <td>solid</td>
+<tr>
+<tr>
+  <td>dotted</td>
+  <td>dot</td>
+<tr>
+<tr>
+  <td>dashed</td>
+  <td>equal_dash</td>
+<tr>
+<tr>
+  <td>double</td>
+  <td>parallel_lines</td>
+<tr>
+</table>
